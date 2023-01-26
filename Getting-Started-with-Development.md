@@ -297,6 +297,6 @@ The credentials used for the system is:
 
 Below are backup codes to bypass 2-step verification:
 
-![backup codes](https://github.com/mlab817/documentation/blob/main/backup%20codes.png)
+[backup codes](https://drive.google.com/file/d/192EuEdgg2e4BiucMwQjxRa5NPEIx3tXj/view?usp=sharing)
 
 > You should not disable two-step verification as it is required in using Gmail as email provider.
