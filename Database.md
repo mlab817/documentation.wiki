@@ -1,5 +1,3 @@
-## 5. Database Schema
-
 PIPS is powered by the PostgreSQL server with PostgreSQL database.
 
 ```shell
