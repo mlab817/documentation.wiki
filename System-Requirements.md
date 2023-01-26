@@ -1,4 +1,4 @@
-# 6.1 Server
+# Server
 
 The server hosting the application was provided by the Information and Communications Technology Service with the following details:
 
@@ -33,7 +33,7 @@ The following services have been installed on the server:
    processes on UNIX-like operating systems.
 4. [Composer](https://getcomposer.org/) - Composer is a tool for dependency management in PHP. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
 
-# 6.2 Software Dependencies
+# Software Dependencies
 
 For the backend, we also used the following packages to extend the functionalities of the application:
 
@@ -66,7 +66,7 @@ For the development environment, the following pieces of software were installed
 | Frontend                                            | https://github.com/mlab817/pips-react.git    | 
 | Manual                                              | https://github.com/mlab817/pips-docs.git     |
 
-# 6.3 Recommended Competencies
+# Recommended Competencies
 
 1. Laravel Developer (experience working in REST API development is a plus).
 2. React Developer with familiarity in responsive design (experience in using Ant Design is a plus).
