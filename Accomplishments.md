@@ -1,5 +1,3 @@
-# Summary of Accomplishments
-
 From July to December 2022, the consultant accomplished the following:
 
 1. Review of the existing systems that can serve as model for the PIP System: the DA-Public Investment Program System 
