@@ -67,6 +67,8 @@ The code for PIPSv2 follow the default Laravel directory, so you can learn more 
 
 An exemption is the `app/helper.php` which contains functions that can be called anywhere from the code.
 
+![app_helper_php](https://user-images.githubusercontent.com/29625844/214731480-7b894d46-47a2-4994-9991-dfb722e20f0b.png)
+
 Since the app is a REST backend, you would find the routing inside `routes/api.php`. The resourceful pattern was 
 used as much as possible. Controllers can be found in `app/http/controllers/api/v1` folder. For the requests, they 
 are validated using the files in the `app/http/requests` directory while responses are formatted using the resources 
