@@ -287,7 +287,7 @@ backend. To set up, follow the steps below:
 4. Choose "Others" in the Select App dropdown and enter the name of the application.
 5. Copy the app password.
 
-The credentials used for the system is:
+The credentials used in the email for the system is as follows:
 
 | Attribute      | Value                 |
 |----------------|-----------------------|
@@ -297,6 +297,6 @@ The credentials used for the system is:
 
 Below are backup codes to bypass 2-step verification:
 
-[backup codes](https://drive.google.com/file/d/192EuEdgg2e4BiucMwQjxRa5NPEIx3tXj/view?usp=sharing)
+[Backup codes](https://drive.google.com/file/d/192EuEdgg2e4BiucMwQjxRa5NPEIx3tXj/view?usp=sharing)
 
 > You should not disable two-step verification as it is required in using Gmail as email provider.
